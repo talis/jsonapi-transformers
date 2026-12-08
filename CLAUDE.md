@@ -15,12 +15,12 @@
 
 Standalone repo: no other Talis repo and no local services. Run from the repo root with the Node version in `.nvmrc` (`nvm use`), after `npm ci` (which also runs `prepare`, and so the build).
 
-| Task | Command |
-|---|---|
-| Unit tests (with coverage) | `npm test` |
-| Lint (eslint + prettier check) | `npm run lint` |
-| Format | `npm run format` |
-| Build both module formats into `lib/` | `npm run build` |
+| Task                                                   | Command                             |
+| ------------------------------------------------------ | ----------------------------------- |
+| Unit tests (with coverage)                             | `npm test`                          |
+| Lint (eslint + prettier check)                         | `npm run lint`                      |
+| Format                                                 | `npm run format`                    |
+| Build both module formats into `lib/`                  | `npm run build`                     |
 | Validate fixture documents against the JSON:API schema | `npm run validate_jsonapi_examples` |
 
 CI (CircleCI) runs, in order: commit message lint, `npm run lint`, `npm run validate_jsonapi_examples`, `npm test`, `npm run build`. Run the same set before opening a PR. The suite needs no services, so a full local run is fine. Run one spec with `npx jest spec/serialisation/serialisers.spec.ts`.
